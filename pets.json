@@ -1,0 +1,56 @@
+[
+    {
+        "pet_id": 1,
+        "type": "dog",
+        "age": 2,
+        "adopted": true
+    },
+    {
+        "pet_id": 2,
+        "type": "cat",
+        "age": 1,
+        "adopted": true
+    },
+    {
+        "pet_id": 3,
+        "type": "dog",
+        "age": 5,
+        "adopted": false
+    },
+    {
+        "pet_id": 4,
+        "type": "rabbit",
+        "age": 3,
+        "adopted": true
+    },
+    {
+        "pet_id": 5,
+        "type": "cat",
+        "age": 7,
+        "adopted": false
+    },
+    {
+        "pet_id": 6,
+        "type": "dog",
+        "age": 1,
+        "adopted": true
+    },
+    {
+        "pet_id": 7,
+        "type": "parrot",
+        "age": 4,
+        "adopted": false
+    },
+    {
+        "pet_id": 8,
+        "type": "cat",
+        "age": 10,
+        "adopted": false
+    },
+    {
+        "pet_id": 9,
+        "type": "hamster",
+        "age": 1,
+        "adopted": false
+    }
+]

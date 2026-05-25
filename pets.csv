@@ -1,0 +1,10 @@
+pet_id,type,age,adopted,age_group
+1,dog,2,True,young
+2,cat,1,True,young
+3,dog,5,False,adult
+4,rabbit,3,True,adult
+5,cat,7,False,old
+6,dog,1,True,young
+7,parrot,4,False,adult
+8,cat,10,False,old
+9,hamster,1,False,young
